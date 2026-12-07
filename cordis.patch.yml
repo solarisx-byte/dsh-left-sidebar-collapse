@@ -1,0 +1,10 @@
+- insert:
+    - id: left-sidebar-collapse
+      name: dsh-left-sidebar-collapse
+
+# The stock Web bundle serves title search with full-text indexing off.
+# Open the Host's in-memory index on the first content search.
+- id: session-query-sqlite
+  config:
+    path: ':memory:'
+    openAt: first-search

@@ -1,0 +1,12 @@
+{
+  "id": "dsh-left-sidebar-collapse",
+  "version": "0.1.8",
+  "main": "./lib/host.js",
+  "description": "折叠式左侧栏与会话搜索弹窗",
+  "engines": {
+    "dsh": "0.2.2-rc.5"
+  },
+  "client": {
+    "main": "./lib/client.js"
+  }
+}

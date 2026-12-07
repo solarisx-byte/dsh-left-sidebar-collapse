@@ -1,0 +1,16 @@
+/.verify/
+/.upstream/
+/.dsh/
+/node_modules/
+/lib/
+/dist/
+/validation/
+/*.tgz
+/coverage/
+*.log
+.npmrc
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
